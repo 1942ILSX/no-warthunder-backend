@@ -80,4 +80,4 @@ Read the [development notes](docs/DEVELOPMENT.md), [local play guide](docs/LOCAL
 [wire protocol](docs/PROTOCOL.md), [level design](docs/LEVEL_DESIGN.md),
 [RL policy contract](docs/RL_POLICY.md), and [training protocol](docs/TRAINING_PROTOCOL.md).
 
-Licensed under the [MIT License](LICENSE).
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
